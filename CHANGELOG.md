@@ -3,6 +3,78 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.15.0] - 2026-11-30
+
+### Added
+
+- Choose a recipe's optional ingredients and optional linked recipes when you
+  add it to the shopping list. They are listed under "Optional" in the sheet
+  that opens from the recipe, unticked, each ingredient with its amount at the
+  size you are cooking. Change the recipe's size on the list later and what
+  you picked follows it.
+- Ranges in a recipe are now real amounts. `@garlic{2-3%cloves}` shows as
+  "2–3 cloves", scales with servings (4–6 cloves when doubled) and adds up on
+  the shopping list and in mise en place: 2 cloves plus 1–2 cloves is 3–4
+  cloves. A range typed with a long dash (2–3) works the same.
+- A timer written as a range, such as `~{25-30%minutes}`, counts down from the
+  lower end. While it runs, and after it rings, the timer has a "+5 min" button
+  that lets it run on to the upper end.
+- Add your shopping list to Apple Reminders: the Share button on the shopping
+  list has a new "Add to Reminders" item. Everything you have not ticked yet
+  goes into a "Cook Shopping List" list in Reminders, one reminder per item
+  with the amount as its note, in the order of your aisles. Use it again after
+  the list changes and the list in Reminders is brought up to date, with new
+  items in their place.
+- Add anything to the shopping list, not only recipe ingredients: tap the plus, type
+  "Milk 2 l" or "3 lemons", and the amount is picked up as you type. Paste a whole list
+  to add it in one go. Items you add yourself join the matching aisle row, and can be
+  edited or removed under "Other items" on the Recipe tab. If the same recipes folder is
+  on more than one iPhone or iPad, update Cook on all of them before you add your own
+  items: an older version of the app damages a shopping list that has them.
+  
+
+  <img src="changelog/0.15.0/shopping-list-manual-items.png" alt="Typing Sugar 1.5kg into the shopping list, with 1.5 kg picked up beside it" width="300">
+- Share the shopping list as plain text or as a Markdown checklist, not only as
+  a PDF: the Share button on the shopping list now opens a menu with the three.
+  Text and Markdown go to the share sheet as text, so you can drop the list
+  straight into a message or a note, with the items you have already ticked
+  marked as done.
+
+### Changed
+
+- The shopping list PDF has a new look: two columns, so a week's shopping
+  usually fits one printed page, with each amount lined up on the right and
+  the date at the top. Items you have already ticked print ticked and greyed
+  out, and the header now carries the app's real name, Cook.
+
+  <img src="changelog/0.15.0/shopping-list-pdf.png" alt="A shopping list PDF with aisles in two columns and three items ticked off" width="400">
+
+### Fixed
+
+- A step timer written as a range no longer shows as "0 minutes" on the recipe
+  screen, and a timer with a fraction ("1.5 hours") keeps its half hour there.
+- An ingredient or piece of cookware written as optional (`@?chives`,
+  `#?whisk`) shows under its own name, without a stray "?" in front.
+- Optional ingredients and optional linked recipes are left off the shopping
+  list unless you picked them. What you picked in another Cooklang app such
+  as CookCLI is listed at the amount you chose there, and a picked recipe
+  brings its ingredients.
+- When choosing the folder for your recipes hands the app a file instead of
+  a folder, the app says so and asks for a folder. Before, it took the file,
+  showed an empty recipe list and could not save anything.
+- When the app can no longer open the folder your recipes are in, it tells
+  you at launch and points you to Settings to choose it again, instead of
+  showing an empty recipe list with no explanation.
+  
+- Adding a meal plan or a recipe to the shopping list no longer freezes the
+  app while its recipes are read. With a long plan in a slow folder that
+  could last five seconds.
+  
+- Items written straight into the shopping list by other Cooklang tools now show up in
+  the app, and an amount written with one under a recipe reads "2 l" instead of "2%l".
+- Two worded amounts for the same ingredient ("a pinch" and "to taste") are now listed
+  with a space after the comma.
+
 ## [0.14.1] - 2026-11-19
 
 ### Fixed
