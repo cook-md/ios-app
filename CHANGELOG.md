@@ -95,6 +95,8 @@ notes stay in the private repository; this file is generated from it.
 - A Browser tab on Clip Recipe: browse to a recipe — including on sites you
   are signed in to — and clip it straight from the page. Select part of the
   page first to clip only that. "Browse the web" in the plus menu opens it.
+
+  <img src="changelog/0.14.0/clip-recipe-browser.png" alt="A recipe page open in the Browser tab of Clip Recipe, with the Clip Recipe button below it" width="300">
 - The app asks for a rating once you have added to the shopping list a few
   times: on the third addition, and once more on the fiftieth.
 
