@@ -3,6 +3,86 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.16.0] - 2026-12-03
+
+### Added
+
+- Your recipes now show in the Files app. With recipes kept in Cook's own storage,
+  open Files › Browse and tap **Cook** under Locations: every recipe and photo is
+  there as a plain file you can open, edit, copy out or add to. The first time,
+  Files asks you to turn the location on. With another recipes folder chosen in
+  Settings, the Cook location holds only a note saying that your recipes are in
+  that folder.
+  
+- Opening a recipe from Files that is already in your recipes folder opens the
+  recipe itself, instead of offering to save a second copy.
+- Photos in HEIC, HEIF, WebP, AVIF and GIF format now sync with Cook Cloud. Before,
+  only JPEG and PNG did, so a photo taken on an iPhone and saved next to a recipe
+  stayed on that one device.
+  
+
+### Changed
+
+- The Cook Pro plan card describes the CookBot allowance as "about 28
+  prompts a month" where it said "28 conversations".
+  
+- A `.cook` file opened from Files, Mail or AirDrop now just shows the recipe:
+  the preview no longer has **Save to Drafts**. To add the file to your recipes,
+  tap **+** and **Import a file**, or put it in your recipes folder in Files.
+  
+- A recipe opened from a meal plan opens at the amount the plan asks for:
+  `@./Pancakes{4%servings}` shows four servings, `@./Pancakes{2}` twice the
+  recipe, and `@./Pancakes{}` follows the plan's own scale. A recipe whose
+  amount is in another unit, such as `{1%slice}`, opens as before.
+  
+- A meal plan shows each recipe by its name alone, without the folders it is
+  in, so a line no longer runs out of room.
+- What a meal plan says before its first day now sits in a plain card at the
+  top, not under an orange day bar with a dot and no name. A day with a name
+  but no date no longer ends in a dot.
+- A meal plan asking for servings of a recipe (`@./Pancakes{10%servings}`)
+  now says "10 servings" next to it instead of "x10", and adds 10 servings'
+  worth to the shopping list. Before, it added ten times the recipe. A recipe
+  linked with another unit, such as `@./Sauce{150%g}`, now goes on the list
+  once instead of 150 times.
+  
+
+### Fixed
+
+- On a recipe's "Add to list" sheet, adding only its linked recipes (without
+  the recipe itself) now adds the amount the recipe asks for. A link asking
+  for 4 servings of a 2-serving sauce adds the sauce twice, not four times.
+  A link given in another unit, such as `{150%g}`, adds it once.
+  
+- A recipe whose photo is a web link no longer holds up the other photos
+  in the recipe list while it downloads.
+- On a Mac running macOS 15 or earlier, Cook no longer quits as soon as it
+  opens.
+  
+- A recipe previewed from Files, Mail or Messages starts right under the bar at the
+  top, with its title sharp. There was an empty band above the title, and on recent
+  iOS versions the title was blurred.
+- After you edit a recipe, its photo is the one the recipe now has: removing
+  or changing `image:` no longer leaves the old photo on screen until you open
+  the recipe again.
+- In German and French, the recipe list's empty and sync messages now speak to
+  you the same way as the rest of the app (du, vous), instead of switching
+  between forms from one tab to the next.
+- A recipe on the shopping list stays there when you move it to another
+  folder or rename it, in the app or in Files, with the same number of
+  servings and the same linked recipes.
+- Step photos land on the same steps as in Cook Editor and CookCLI. Every
+  section counts when numbering `Recipe.Section.Step.jpg`, an opening note or
+  a section of notes only included, so the photos of the sections after one
+  are no longer shifted. Photos numbered across the whole recipe
+  (`Roast Chicken.3.jpg`) show on recipes with sections too.
+  
+- Signing out, or switching sync to another account, right after a sync no
+  longer risks a "database disk image is malformed" error the next time you
+  turn sync on.
+- A recipe whose photo is a web address downloads it once when you open it,
+  not twice, and the recipe list's photos no longer wait for it.
+
 ## [0.15.0] - 2026-11-30
 
 ### Added
