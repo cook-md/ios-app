@@ -3,6 +3,167 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.17.0] - 2026-12-11
+
+### Added
+
+- Kitchen now keeps the recipes you are cooking. Tap **Start cooking**, and
+  when you swipe the recipe down, the recipe waits in Kitchen: its photo,
+  where you are (the section, or the start of the step) and a bar for how
+  far you have got, with its timers under it. Tap it to go back to the page
+  you left, at the same scale, also after you close the app. **Start
+  cooking** on the recipe's page goes on from there too. Looking at a
+  timer's step does not move your place.
+- **Finish cooking**, in cooking mode's **…** menu, or **Finish** on the
+  last step, finishes the recipe and moves it to **Recents**, with how long
+  you cooked it; **Undo** on the recipe's page brings it back. It leaves the
+  recipe's timers running: a recipe that still has timers keeps a card for
+  them in Kitchen until they are done, and moves to Recents then.
+- When the food is ready, hold the recipe's card and choose **Finish
+  cooking**: the recipe moves to Recents, its running and paused timers
+  stop, and **Undo** brings the recipe and those timers back. **Finish all
+  recipes**, in the **…** menu, asks first, then finishes every recipe in
+  Kitchen and stops their timers; timers you started in Kitchen keep
+  running.
+- Tap a recipe in Recents to open its page and cook it again. A recipe you
+  have not touched for 36 hours moves to Recents as "Not finished", and its
+  paused timers stop. A recipe with a timer still running stays in Kitchen.
+  To take a recipe off Recents, swipe it left and tap **remove**, or hold it
+  and choose **Remove from Recents**; **Undo** brings it back. The app still
+  remembers that you cooked it, and the next time you cook it, it comes
+  back to Recents when you finish.
+
+  <img src="changelog/0.17.0/kitchen-active-recipes.png" alt="Kitchen with Nut roll being cooked at Assembly and Carbonara at a later step, each with a bar part filled, and Soft egg in Recents, cooked for 1 min" width="300">
+- The screen stays on while you cook: while Cook is open and in front,
+  on any screen of the app, the screen does not turn off. To let it turn
+  off as usual, tap the sun at the top right of Kitchen, beside "…"; a
+  note at the bottom says so, and a second tap keeps it on again. Cook
+  remembers your choice. Cooking mode keeps the screen on by itself, as
+  before.
+
+  <img src="changelog/0.17.0/kitchen-display-on.png" alt="Kitchen with two timers running, the filled sun at the top right beside …, and the note Screen stays on while you cook" width="300">
+
+### Changed
+
+- Cooking mode's top now names the recipe, and under it the section and
+  the step you are on, with a thin line for how far you have got. In a
+  recipe with sections, tap it to jump to another section.
+- The **…** button at the top right has **All ingredients**, every
+  ingredient of the recipe at once as its page lists them, each once with
+  its amounts added up, and **Finish
+  cooking**, which takes you back to the recipe's page with **Undo**. The
+  last step has a **Finish** button that does the same.
+- Cooking more than one recipe? A button with a pot at the top left lists
+  them: tap one to switch to it, at its place. The recipe you leave waits
+  in Kitchen.
+- **Done** and **Back** are gone from cooking mode: swipe the recipe down
+  to leave it, and it waits in Kitchen. On a phone turned sideways, where
+  the recipe cannot be swiped down, a back arrow is still there.
+
+  <img src="changelog/0.17.0/kitchen-cooking-bar.png" alt="Cooking mode for Nut roll with the menu of its sections open under the recipe's name, Dough checked" width="300">
+- A time in a recipe's step is now a button: tap it and its timer starts at
+  once, counting down right there in the step. Tap it again to pause or go
+  on, or touch and hold it for **Pause**, **+1 min** and **Stop**
+  (**Resume** and **Stop** while it is paused); Stop puts the time back,
+  ready to start again. When its time is up and Cook shows the Time's up
+  card, the time says **Time's up** too, and a tap on it stops the alarm, as
+  **Stop** on the card does.
+- The sheet with a wheel that a time in a step used to open is gone, and
+  with it choosing another length before you start. A range ("10–15 min")
+  starts at its shorter time; when Cook shows the Time's up card, the card
+  offers the rest. For a little longer, start the time and use **+1 min**;
+  for another length, start a custom timer in the Timers sheet, where
+  **Edit timer** can change it.
+- A step's text in cooking mode has more room between its lines, and starts
+  at the same left edge as the step's ingredients.
+- The timers button in cooking mode now shows the time left on this
+  recipe's next timer, and from two timers a small badge with how many are
+  going, paused ones included. It opens a new **Timers** sheet: quick
+  timers, a custom timer with a name, this recipe's running and paused
+  timers with the next one on top, and the recipe's other times, each ready
+  to start. In a recipe with no times and nothing going, it opens ready to
+  set a custom timer. Touch and hold a timer there to pause or resume it, add a
+  minute, or stop it; a timer you started yourself has **Edit timer** and
+  **Delete** in place of Stop, and for a few seconds **Undo** brings a
+  deleted one back. The old list's round arrow and its swipe to delete are
+  gone: stop or delete a timer from its touch-and-hold menu.
+
+  <img src="changelog/0.17.0/kitchen-cooking-timers.png" alt="Cooking mode for Nut roll on Step 2, with 30 min counting down in the step's text and the timers button showing its time" width="300">
+- The Timers tab is now **Kitchen**. Start a timer from the chips at the top:
+  1, 5 or 10 minutes, or Custom for any length and a name of your own;
+  tap Custom again to put it away.
+
+  <img src="changelog/0.17.0/kitchen-tab.png" alt="The Kitchen tab with one running timer in the Next up card" width="300">
+- A recipe's timers share one card under the recipe's name. For a recipe you
+  are not cooking, tap the name to open it in cooking mode at the step of the
+  timer that rings first, with the amounts at the scale you last used; a
+  timer with no step opens the recipe's own page. The timer that rings
+  first is marked "Next up". The list is put in order, soonest first, each
+  time you come back to Kitchen and when its top timer goes, so nothing
+  jumps while you touch it: a new timer joins at the bottom, and the top
+  row, the one large row, turns grey when you pause it.
+- A timer you started in Kitchen, or from cooking mode's quick timers, moves
+  to Recents when it finishes, and one tap starts it again. Swipe a timer
+  left to delete it (to stop it, for a timer written in a recipe).
+- A timer is called by the name its recipe gives it (a timer the recipe
+  calls "bake" shows as "Bake"), else by its section, else by the start of
+  its step. One you start yourself is "Quick timer" or the name you typed.
+  Notifications and alarms name your own timers together with their length.
+  Pause and resume are on each row; a timer no longer has a screen of its own.
+- In the timer wheel, in Kitchen and in cooking mode, VoiceOver now names
+  the columns: hours, minutes, seconds.
+- Touch and hold a timer in Kitchen for a menu: pause it, give it one more
+  minute with **+1 min**, open its step in the recipe, or delete it (stop
+  it, for a timer written in a recipe).
+
+  <img src="changelog/0.17.0/kitchen-timer-actions.png" alt="A timer in Kitchen held down, with a menu of Pause, Edit timer, +1 min and Delete" width="300">
+- Set a timer a little wrong? Hold a timer you started yourself and choose
+  **Edit timer** to add or remove time without starting over. The timer
+  keeps running while you choose, and you cannot remove it down to nothing
+  by accident. For a timer low on the screen, the list moves up so the whole
+  panel is in view.
+- Deleted the wrong timer? **Undo** shows at the bottom of Kitchen for a few
+  seconds and brings the timer back with the clock where it should be: the
+  time it was away is counted. Undo goes when you leave Kitchen.
+- The new **…** button at the top of Kitchen has **Delete all timers**, for
+  clearing up when the cooking is done: every running and paused timer goes,
+  Recents stays, and Undo brings all of them back.
+- With VoiceOver or Switch Control, the menu's actions are offered by name on
+  each timer's row, with no need to touch and hold.
+- When a timer runs out while Cook is open, a dark card comes up at the
+  bottom of the screen, on whatever screen you are on, in place of the
+  sheet that covered everything. The screen under it stays usable: you can
+  keep scrolling, tapping and typing beside the card. Tap **+1 min** to
+  give the timer one more minute, or **Stop**. Stop puts a timer from a
+  recipe's text back on its step, ready to start again; a timer you set
+  yourself, in Kitchen or in cooking mode, stays in Recents. On iOS 26, if
+  you allowed Cook to use alarms, Cook leaves its timers to the system's
+  alarms: no card comes up, and Kitchen marks no recipe.
+- A timer from a range in a recipe ("25–30 minutes") says "check it" and
+  also offers the rest of the range, such as **+5 min**.
+- On a card for a recipe's timer, tap the top of the card to open the
+  recipe, at the timer's step when it has one (not while you are writing a
+  recipe). The card stays up until you answer it, and rings while Cook is
+  open.
+- When several timers run out, they wait on one card: the first to run out
+  is on top, marked "1 of 2" when two are waiting, and answering it brings
+  up the next. One bell rings for all of them.
+
+  <img src="changelog/0.17.0/kitchen-times-up-card.png" alt="Kitchen with a running Quick timer and Tea and Eggs in Recents; at the bottom a dark card reads Eggs, time's up, Your timer, 1 of 2, with +1 min and Stop, and a second card's edge shows under it" width="300">
+- In Kitchen, a recipe whose timer has run out is marked "Time's up" and
+  comes first until you answer its card. The Undo toast and the end of the
+  list stay above the card.
+
+### Fixed
+
+- On a phone turned sideways, a recipe's page now has a close button at the
+  top left. Before, it could not be closed without turning the phone back.
+- VoiceOver now names cooking mode's **Previous step** and **Next step**
+  arrows, and says when one is dimmed.
+- Two equal times in one step ("boil 5 min … rest 5 min") are now two
+  separate timers. Before, only the first could be tapped, and both were one
+  timer, so the second could not be started while the first ran.
+
 ## [0.16.0] - 2026-12-03
 
 ### Added
