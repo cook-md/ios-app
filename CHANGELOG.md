@@ -3,7 +3,7 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
-## [0.17.0] - 2026-12-12
+## [0.17.0] - 2026-12-13
 
 ### Added
 
@@ -163,6 +163,19 @@ notes stay in the private repository; this file is generated from it.
   with Basic's price after the trial. Cook Pro is still one tap away under
   "Explore plans".
 
+- When you cook several recipes, the list behind the pot at the top left of
+  cooking mode keeps the same order whichever recipe is open: the recipes in
+  the order you started them, the one on screen checked. Choosing another
+  recipe there now takes you straight to the step you left it at, without the
+  recipe sliding down and back up.
+
+- In Kitchen, recipes you're cooking with no timer running stay in the order
+  you started them: opening one and closing it no longer moves it to the top.
+
+- A recipe you're cooking, opened from Kitchen, from a timer or from a link to
+  a step, now slides up already in cooking mode, instead of showing the recipe
+  first and then moving on to the step.
+
 ### Fixed
 
 - On a phone turned sideways, a recipe's page now has a close button at the
@@ -172,6 +185,13 @@ notes stay in the private repository; this file is generated from it.
 - Two equal times in one step ("boil 5 min … rest 5 min") are now two
   separate timers. Before, only the first could be tapped, and both were one
   timer, so the second could not be started while the first ran.
+
+- Ingredients ticked off on a mise en place page stay ticked when you switch
+  to another recipe and back, or close the recipe and continue it from
+  Kitchen.
+
+- On a mise en place page you can tick an ingredient by tapping anywhere on its
+  row, not only on its name, box or quantity.
 
 ## [0.16.0] - 2026-12-03
 
