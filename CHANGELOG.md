@@ -3,6 +3,93 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.18.0] - 2026-12-17
+
+### Added
+
+- Make a meal plan in the app: tap "+" and New meal plan. It opens on the
+  coming week with breakfast, lunch and dinner for each day, ready to fill in,
+  and shows up above your recipes once you save it.
+
+  <img src="changelog/0.18.0/meal-plan-editing.png" alt="The editor with a new meal plan: a dated week with breakfast, lunch and dinner for each day" width="300">
+- Change a meal plan you have: Edit meal plan in its "…" menu, or Edit when
+  you long-press it in the list. A plan with a mistake in its text has the
+  button next to the mistake.
+- Open a meal plan (`.menu`) someone sent you: from Files, Mail or AirDrop it
+  shows as a plan, with its days and meals, and a tap opens a recipe you have.
+  To keep it, choose Import a file in the "+" menu; it goes into Plans.
+
+  <img src="changelog/0.18.0/meal-plan-files.png" alt="A meal plan sent by a friend, with its days, meals and recipes" width="300">
+- Files, Mail and Messages preview a meal plan as they do a recipe.
+- A link in a recipe's note can open another of your recipes, such as
+  `[Spinach pie](<./Spinach pie.cook>)`, on the recipe's page and while you
+  cook. A link to an email address opens a new message. Touch and hold a note
+  to see the address each web or email link leads to.
+
+  <img src="changelog/0.18.0/note-links.png" alt="A pizza dough recipe whose note links to a shaping guide and to a spinach pie recipe" width="300">
+- Export a recipe from its "…" menu: as a PDF to print or send, with its
+  photos, or as text to paste into a message or a note. Both use the servings
+  you picked.
+
+  <img src="changelog/0.18.0/recipe-export.png" alt="The recipe's menu with Export as PDF and Export as Text" width="300">
+- Export a meal plan as a PDF from the "…" at the top of the plan, to print
+  it or put it on the fridge.
+- Add your own photos to a recipe: open its "…" menu and tap Add photo to take
+  one or choose one from your library. While cooking, Add photo in the "…" menu
+  adds a photo to the step on screen. You can replace or delete a photo there
+  too.
+
+  <img src="changelog/0.18.0/recipe-photos.png" alt="A recipe's menu with Add photo open" width="300">
+
+### Changed
+
+- The "+" menu has a line between making a recipe or a meal plan yourself and
+  the ways to bring one in.
+- Cook now speaks to you the same way on every screen in German, French,
+  Russian, Spanish and Brazilian Portuguese. German always says "du" and
+  French always says "vous", where some screens used to switch. Each
+  language now uses one word for each thing: Settings, Done, Delete versus
+  Remove, a subscription plan, the shopping list. Its typography is
+  corrected too: ellipses, French spacing before "?" and "!", and the
+  quotation marks each language uses.
+- Fixed translations that said the wrong thing. A Russian sign-up line
+  said you agree to the privacy policy. A Portuguese subscription line had
+  lost "renews automatically". A French time left came out ungrammatical
+  for times in hours. "Timer ID" was left in English. A Russian count of
+  21 servings came out as "one serving". The Cook Cloud plan screen's
+  title is no longer cut off in French, Russian and Portuguese, and Settings
+  calls the service Cook Cloud everywhere, not "Cookcloud".
+
+- The app calls itself Cook everywhere, as on your home screen: on the welcome screen, when you share a recipe or photos to it, and when you turn on sync.
+- Clearer words in German and French: the shopping list's Aisle tab is "Abteilung", Start cooking is "Kochen starten" in onboarding too, and the timer that rings next is "Prochain". A Time's up card left for more than a day says "2 days ago" in every language, and German gets the grammar right ("vor 2 Tagen").
+
+### Fixed
+
+- A link to a recipe with an accent in its name opens it, from another recipe
+  or from a meal plan. Before, the app could say the recipe was not there.
+- Search finds recipes whether or not you type the accents: "crepes" finds
+  "Crêpes", and "crêpes" finds "Crepes".
+- Photos of a recipe with an accent in its name show, and can be replaced or
+  deleted, also when the files came from another device or program.
+- A recipe with a long block of details at the top, such as nutrition values,
+  shows its title, time and tags in the recipe lists.
+- Finishing a recipe in cooking mode while one of its timers is still running now asks whether to stop the timers or keep them going. Before, the finished recipe stayed in Kitchen among the recipes being cooked. Kept timers go on in Kitchen, each on its own with the recipe's name, and the recipe moves to Recents. Stopped timers come back with Undo, along with the recipe.
+
+  <img src="changelog/0.18.0/finish-asks-about-timers.png" alt="Cooking mode asking “Stop this recipe’s timers?” with Stop timers, Keep timers and Cancel" width="300">
+- A meal plan linked from a recipe opens as a plan, with its days. It used to
+  open as a recipe, with Start cooking.
+- A link to a meal plan opens the plan, not a recipe page with its text.
+- A recipe with a mistake in its text, such as a pan or an ingredient with no
+  name, no longer closes the app. Its page says what is wrong and on which
+  line, shows the text so you can still read it, and has a button to edit it.
+  Meal plans do the same.
+
+  <img src="changelog/0.18.0/recipe-mistakes.png" alt="A soup recipe saying that a pan on line 8 has no name, with its text below" width="300">
+- Bold, italics and links in a recipe's notes look as they should, without
+  the asterisks and brackets around them.
+- A recipe photo that was replaced, here or on another of your devices, shows
+  in the recipe lists and in Kitchen instead of the old one.
+
 ## [0.17.0] - 2026-12-13
 
 ### Added
