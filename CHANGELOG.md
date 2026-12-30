@@ -3,6 +3,60 @@
 What changed in each release of the app, newest first. Internal engineering
 notes stay in the private repository; this file is generated from it.
 
+## [0.21.0] - 2026-12-29
+
+### Added
+
+- Colours in the editor: ingredients, cookware, timers, sections and the meals
+  of a meal plan each have their own while you write, so a missing brace shows
+  at once.
+
+  <img src="changelog/0.21.0/editor-colours.png" alt="A recipe in the editor with its ingredients, cookware and timers in colour" width="300">
+- Suggestions while you write: type `@` or `#` in the editor and tap a name
+  above the keyboard. Recipes offer the ingredients and cookware you already
+  used and the products of your aisles; meal plans offer your recipes first, so
+  nobody has to type where a recipe is. In a meal plan the row above the
+  keyboard has `-`, which begins a recipe's line, and `\`, which ends a meal's,
+  in the place of `#` and `~`.
+
+  <img src="changelog/0.21.0/editor-suggestions.png" alt="A recipe suggested above the keyboard while writing a meal plan" width="300">
+- Take a copy of all your recipes: Export all recipes, in Settings under Recipe
+  Storage, puts them in one .zip with their photos, meal plans and folders. Save
+  it to Files or send it wherever you like. It's there when your recipes are kept
+  in the app itself.
+
+  <img src="changelog/0.21.0/export-all-recipes.png" alt="Export all recipes in Settings, under the current folder" width="300">
+- Nutrition for every recipe: with Cook Basic or Cook Pro, a recipe without
+  nutrition values gets them worked out from its ingredients, in the Nutrition
+  tab on its page. They are an estimate, and the tab says how many ingredients
+  were counted. Your recipe stays as you wrote it.
+- See a recipe's nutrition: a recipe that has nutrition values shows them in a
+  new Nutrition tab on its page. Add them to a recipe of yours with
+  `nutrition:` at the top of its text. You can turn the tab off in Settings,
+  under Features.
+
+  <img src="changelog/0.21.0/nutrition-tab.png" alt="A recipe's Nutrition tab with energy, protein, fat and more for one serving" width="300">
+- Turn off what you don't use: Settings has a new Features card with a switch
+  for the shopping list, meal plans and favourites. Turning a feature off hides
+  it. Nothing is deleted: meal plans you already have stay among your recipes,
+  and everything comes back when you turn the feature on again.
+
+### Changed
+
+- When a site won't let us import a recipe from its link, such as NYT
+  Cooking, the import screen now offers **Open in browser**: the page opens
+  right there, and you tap **Clip Recipe**.
+- If you have free sync from before Cook had plans, you can now get Cook Basic
+  or Cook Pro in the app when you tap something your account doesn't have. Your
+  free sync and imports stay yours, even if you cancel later.
+- "Meal plan has been updated", "Ingredients have been added to the shopping
+  list" on a meal plan, and "… isn't here yet" for a link to a recipe you
+  don't have now show in the bar at the bottom, as every other message does,
+  instead of a black box in the middle of the screen.
+- Meal plans no longer have a scale button. A plan shows the portions written
+  in it, and you can still scale each recipe on its own page. A plan you had
+  scaled is back to its written portions.
+
 ## [0.20.0] - 2026-12-25
 
 ### Added
